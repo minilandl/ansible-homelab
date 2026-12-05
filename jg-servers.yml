@@ -13,14 +13,17 @@
     - roles/jg_server_packages
     - roles/jg_users
     #- roles/jg_sshkey
-    #- roles/jg_pki_cert
+    - roles/jg_pki_cert
   vars:
    # ad_username:
    # ad_password:
     fqdn: jaspergreenhill.com
     user_jasper: jasper
     dnsserver: 10.0.40.3
+    dnsserverdc1: 10.0.10.10
+    dnsserverdc2: 10.0.10.11
     domainname: jg-dns.jaspergreenhill.com
+    domainnamedc: jg.net.au
     patch_update_scope: all
     patch_auto_reboot: true
     patch_schedule_oncalendar: "Thu *-*-* 03:30:00"

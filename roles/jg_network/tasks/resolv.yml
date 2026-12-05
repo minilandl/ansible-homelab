@@ -29,5 +29,8 @@
     path: /etc/resolv.conf
     block: |
       search {{domainname}}
+      search {{domainnamedc}}
       nameserver {{dnsserver}}
+      nameserver {{dnsserverdc1}}
+      nameserver {{dnsserverdc2}}
     marker: "# {mark} ANSIBLE MANAGED BLOCK nameserver"
